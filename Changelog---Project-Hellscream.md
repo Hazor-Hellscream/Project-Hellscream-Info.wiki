@@ -1,5 +1,7 @@
 # Changelog - Project Hellscream.org
 
+![](https://hellscream.org/template/wod/images/wow-logo.png)
+
 ## 0.1.5 - Live Now
 
 ### Core:
@@ -12,7 +14,7 @@ Fixed crash issue with unknown interrupt being called while player had movement 
 - [Eminence] now heals the Monk.
 
 ### Shaman:
-- [Spiritwalker's Grace] works fine with [Elemental Blast] [Lava Burst] now without crash issues.
+- [Spiritwalker's Grace] works fine with [Lava Burst] now without crash issues.
 
 ### Warlock:
 - Fixed issue where you were able to cast [Demonic Circle: Teleport] while you have no [Demonic Circle].
