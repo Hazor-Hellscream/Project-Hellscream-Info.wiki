@@ -27,7 +27,7 @@ WoD-Auchindoun (Normal)
 
 Skyreach (Normal)
 
--Added scripts to all creatures and instance script working now at Blizzlike 98%.
+- Added scripts to all creatures and instance script working now at Blizzlike 98%.
 
 ### Zones:
 Gorgrond
@@ -123,14 +123,14 @@ WoD-Auchindoun *Normal*
 - Database/Zones: Fixed up the intro quest chain to create your garrison [Horde] side.
 - Core/Scripts: The "Hellscream Teleporter" fixed the locations of what is listed below.
 
-Dungeon teleports fixed:
-Auchindoun.
+### Dungeon teleports fixed:
+- Auchindoun.
 
-Raid teleports fixed:
-Hellfire Citadel. 
+### Raid teleports fixed:
+- Hellfire Citadel. 
 
-World Bosses teleports fixed:
-Supreme Lord Kazz.
+### World Bosses teleports fixed:
+- Supreme Lord Kazz.
 
 ## 0.1.3
 
@@ -147,17 +147,17 @@ Supreme Lord Kazz.
 - Core/Scripts: [Beta Only] WoD Intro NPC will now give Season 2 gear with the level boost to 100.
 - Core/Scripts: The "Hellscream Teleporter" will now have locations for what is listed below.
 
-Dungeon teleports added:
-Bloodmaul Slag Mines.
-Iron Docks.
-Skyreach.
-Grimrail Depot.
-Shadowmoon Burial Grounds.
-The Everbloom.
-Upper Blackrock Spire.
+### Dungeon teleports added:
+- Bloodmaul Slag Mines.
+- Iron Docks.
+- Skyreach.
+- Grimrail Depot.
+- Shadowmoon Burial Grounds.
+- The Everbloom.
+- Upper Blackrock Spire.
 
-Raid teleports added:
-Blackrock Foundry fixed.
+### Raid teleports added:
+- Blackrock Foundry fixed.
 
 ## 0.1.2
 
