@@ -1,0 +1,220 @@
+# Changelog - Project Hellscream.org
+
+## 0.1.5 - Live Now
+
+### Core:
+Fixed crash issue with unknown interrupt being called while player had movement allowed for spells e.g. Ice Floes.
+
+### Mage:
+- [Ice Floes] now works fine with [Blizzard].
+
+### Monk:
+- [Eminence] now heals the Monk.
+
+### Shaman:
+- [Spiritwalker's Grace] works fine with [Elemental Blast] [Lava Burst] now without crash issues.
+
+### Warlock:
+- Fixed issue where you were able to cast [Demonic Circle: Teleport] while you have no [Demonic Circle].
+
+### Dungeons:
+WoD-Auchindoun (Normal)
+
+- Fixed up missing gameobject script with "Talador Portal".
+- Added 2nd bosses [Torn Spirits] mechanic.
+- Fixed most mob phases and fix some spawn positions.
+- Fixed all soul transporters.
+
+Skyreach (Normal)
+
+-Added scripts to all creatures and instance script working now at Blizzlike 98%.
+
+### Zones:
+Gorgrond
+
+- Fixed multiple Gorgrond NPCs to a Blizzlike state.
+- Fixed [Snatch 'n' Grab] quest.
+- Fixed [The Secret of the Fungus] quest.
+- Somewhat fixed [Lost Mole Machines] quest.
+- Fixed [Surprise Attack Fix] quest.
+- Fixed [Buried Hozen Treasure] quest.  
+- Fixed [Welcome to Gorgrond] Part 1 quest.
+- Fixed Podling Scavenger level. 
+- Fixed Lyalia npc.
+- Fixed Aggressive Growth level.
+- Fixed Podling Scavenger respawn timer.
+- Fixed Harvester Ommru aggro text.
+- Fixed Rangari Kaalya and Yrel text.
+- Fixed [Naielle's Watch] Bunny Phase setup.
+- Fixed Creature text upon completing [I Drew Aggro...culture] quest.
+-----------------------------------------------------------------------------------------------
+### To-do-list in 0.1.6: 
+
+Core:
+- Finish off rework of phasing and areatrigger systems around 90% completed.
+
+Dungeons:
+WoD-Auchindoun
+- Fix 1st bosses Holy shiled PoS ratio.
+- Add some missing spells/game objects to Auchindoun database.
+
+Bloodmaul:
+- Will start progression on polishing up this dungeon before next update.
+
+## 0.1.4a
+
+### Monk:
+- Spinning Jade Kick no longer proc's Eminence.
+- Renewing Mist completely reworked: Now targets players with lowest health and without the buff, if every player has the buff, target the player with the shortest duration remaining on Renewing Mist and rebuff them.
+
+### Warlock:
+- Fixed issue where Summon Infernal when used with Demonic Servitude wouldn't summon the creature - closes issue #449.
+
+### Dungeons:
+WoD-Auchindoun *Normal*
+
+- Fixed up missing gameobjects scripts with soul transporters.
+- Fixed all issues with first 2 boss encounters, still needs mechanics adjusted.
+- Fixed 3rd boss to trigger spawn Blizzlike event/mechanics when all Pyromantics/Felguard mobs are cleared in 30 yards of boss portal.
+- Fixed 4th boss to trigger once all mini bosses cleared and soul transports used.
+
+## 0.1.4
+
+### Monk:
+- Fixed issue where Enveloping Mist / Surging Mist was instant cast on targets other than your Soothing Mist target.
+- Fixed issue where Rising Sun Kick when used in conjunction with Storm, Earth, and Fire would cause server to crash.
+- Fixed issue where you would receive Mana Tea while not in combat.
+- Potential fix for Chi Torpedo.
+
+### Paladin:
+- Fixed issue where Holy Shock would be casted twice.
+- Fixed issue where Beacon of Light and Beacon of Faith couldn't be applied to the same target simultaneously.
+
+### Warlock:
+- Fixed issue where Ritual of Summoning portal wasn't clickable.
+- Fixed issue where Soulwell wouldn't spawn for Warlocks casting Create Soulwell.
+
+### Dungeons:
+- WoD-Auchindoun core scripts/database spawns added.
+
+### Creatures:
+- Aggro fixed on a lot of Draenor creatures.
+- Maraad Talks when player has secrets of gorgrond quest.
+
+### Creature_Text:
+- Added some of the missing creature texts for main NPCs in gorgrond.
+
+### Phasing:
+- Fixed issue with Horde pre-quest chain creation of garrison, leaving player stuck in phase bug.
+
+## 0.1.3a
+
+- [Fixed] Database/Creature: Added all Tanaan Jungle (110) creatures spawned/templates.
+- [Fixed] Database/Creature: Added Supreme Lord Kazz spawned/template.
+- [Fixed] Core/Scripts: Supreme Lord Kazz creature scripts/smartAI.
+- Core/Scripts: Fixed BRF non-targetable bosses.
+- Database/Dungeons: Enabled Auchindoun for testing.
+- Database/Raids: Enabled Hellfire Citadel for testing. [In Development]
+- Database/Zones: Enabled Tanaan Jungle (110) for testing.
+- Database/Creature: Creature_template has been completely filled with all missing creatures now, they may not be working correctly but will be there. [For all content]
+- Core/Spell: Monk Spell - [Storm, Earth, and Fire] - is disabled until fixed.
+-Server/Lag: All server lag issues/load times are fixed now, on a restart from crash the server will load instantly.
+- Database/Dungeons: Creatures spawned in Grimrail Depot now may need some scripts.
+- Database/Zones: Fixed up the intro quest chain to create your garrison [Horde] side.
+- Core/Scripts: The "Hellscream Teleporter" fixed the locations of what is listed below.
+
+Dungeon teleports fixed:
+Auchindoun.
+
+Raid teleports fixed:
+Hellfire Citadel. 
+
+World Bosses teleports fixed:
+Supreme Lord Kazz.
+
+## 0.1.3
+
+- Core/Spell: Updated ScriptName for 69791 (Fire Spirit).
+- Core/Spell: Fixed issue where Wrath critical strikes wouldn't increase healing received by Dream of Cenarius (restoration).
+- Database/Creature_text: Missing text for Assistant Brightstone.
+- Core/Quest: Tweaked Rescue Rangari Quest [ID: 35050] Blizzlike Fixed.
+- Core/Spell: Fixed all issues with Stagger.
+- Core/Quest: The Secrets of Gorgrond [ID: 35556] fixed.
+- Database/Creature: Moonbark Ancient UNIT_FLAG_STUNNED fixed.
+- Database/Creature: Shadowmoon Stalker level reduced to 90.
+- Core/Creatures: Loads of fixes to Gorgrond creatures.
+- Core/Zone: Gorgrond [We Need An Outpost] Storyline ID: 52.
+- Core/Scripts: [Beta Only] WoD Intro NPC will now give Season 2 gear with the level boost to 100.
+- Core/Scripts: The "Hellscream Teleporter" will now have locations for what is listed below.
+
+Dungeon teleports added:
+Bloodmaul Slag Mines.
+Iron Docks.
+Skyreach.
+Grimrail Depot.
+Shadowmoon Burial Grounds.
+The Everbloom.
+Upper Blackrock Spire.
+
+Raid teleports added:
+Blackrock Foundry fixed.
+
+## 0.1.2
+
+- Script/Misc: Added Beta Teleporter Npc code.
+- Script/Misc: Added Beta Gear Npc code.
+- Core/Spell: Fix all issues with Frozen Orb.
+- Core/Spell: Fix all issues with Storm, Earth, and Fire (Monk).
+- Core/Spell: Fix issue where Paralysis would aggro the target.
+- Core/Spell: Temporary fix for Heroic Leap.
+- Core/Spell: Fix crashing issue with Force of Nature.
+- Core/Quest: Fix for Rescue Rangari [35050].
+- Core/Spell: Fix issue where Conjure Refreshment Table wouldn't create the game object.
+- Core/Spell: Implement missing scriptnames for Mastery: Ignite and Glyph of Ignite (Mage).
+- Core/Spell: Fix issue where Summon Jade Serpent spell wouldn't summon the NPC.
+- DB/Quest: Fixed "The Dark Portal" to new intro temp start.
+- All new characters will start at level 1 with a Intro WoD Npc, at all start zones - Will give you level 100 teleport you to Caverns of Time and some bags, gear, gold etc.
+- Respawns time fixed on creatures.
+- All quest prior/next have been adjusted.
+- Highmaul/Blackrock Foundry is open to testing.
+- Grom Hellscream Xp changer is being moved from "CoT" to all start zones.
+- Choice to level to max in WoD content with Npc or level 1 - 100 to with x1-x5 rates. "In Beta Only"
+- All start locations fixed to normal again.
+- Done some more overall phasing work in database.
+- Website has improvements also.
+- Lots of database fixes have been added also for all zones.
+
+## 0.1.0a
+
+- Warlords of Draenor intro quest working. [Not scripted]
+- Fixed start location to Carverns of Time ready for intro scripts.
+- Added Gear, Flying Trainer, Mount vendors to new start zone.
+- Loads of Quest, SmartAI, Creature fixes.
+- Fixed AoE Loot in party/groups.
+- Fixed characters not being deleted in Database to free names.
+- Fixed Alliance/Horde Garrison creations.
+- Fixed Highmaul.
+- Fixed some classic dungeon spawns.
+- More Phasing reworks across all zones.
+
+## 0.1.0
+
+- All garrison/draenor content unlocked for testing.
+
+- Garrisons working up to level 2 with blueprints and followers and quests.
+
+- Fixed all smartAi with creature spells/text.
+
+- Fixed all mmaps/vmaps again.
+
+- AoE loot fixed.
+
+- Fixed all Quest POI for knowing where to go in Draenor/other zones while questing. "Fixes in-game quest helper"
+
+- Fixed intro to your garrisons quest for horde/respawn timer updated to many mobs.
+
+- Fixed Horde garrison creation.
+
+- Fixed an error if you deleted your character it would not free the name up after deletion.
+
+- Done some reworking to the Phasing, all phases will be working better now.
