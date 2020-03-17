@@ -11,21 +11,7 @@ Download Project Hellscream Client's Here: Client download links on our main pag
 You must have a torrent client installed to download Project Hellscream, we recommend uTorrent.
 - uTorrent Download Link: [Download](https://www.utorrent.com/downloads/)
 
-You may now need to download utorrent to download the client and start playing! If you need any help, do not hesitate tojoin our discord.
-
-How To Play?
-
-    First of all, you must create an account. The account is used to log into both the game and our website here: https://www.hellscream.org/register, remember to login with your Email/Password.
-
-    Download Project Hellscream Client's Here: Client download links on our main page, Top right corner. https://hellscream.org/
-
-You must have a torrent client installed to download Project Hellscream, we recommend uTorrent.
-
-https://github.com/Hazor-Hellscream/Project-Hellscream-Info/wiki/How-To-Play%3F
-
-
-You may now start playing! If you need any help, please report all bugs here https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues.
-
+You may now need to download utorrent to download the client and start playing! If you need any help, do not hesitate to join our discord.
 
 How to Fix Error #114:
 
