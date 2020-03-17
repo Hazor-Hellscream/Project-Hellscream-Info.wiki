@@ -211,8 +211,6 @@ WoD-Auchindoun *Normal*
 
 - AoE loot fixed.
 
-- Fixed all Quest POI for knowing where to go in Draenor/other zones while questing. "Fixes in-game quest helper"
-
 - Fixed intro to your garrisons quest for horde/respawn timer updated to many mobs.
 
 - Fixed Horde garrison creation.
