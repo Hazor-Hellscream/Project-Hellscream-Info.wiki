@@ -10,5 +10,5 @@
 ## Website Host: 
 - Online
 --------------------------------------
-## Latest Server News:
-- Coming soon
+## Last World Server Crash:
+- 03/17/2020 - @ 6:12am.
