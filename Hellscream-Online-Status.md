@@ -1,0 +1,14 @@
+# Hellscream Online Status
+![](https://camo.githubusercontent.com/610b895cb6e795ea7937fee15896fae2607ff585/68747470733a2f2f68656c6c73637265616d2e6f72672f74656d706c6174652f776f642f696d616765732f776f772d6c6f676f2e706e67)
+
+## Dedicated Server:
+- Online
+## Bnet Server:
+- Online
+## World Server:
+- Online
+## Website Host: 
+- Online
+--------------------------------------
+## Latest Server News:
+- Coming soon
