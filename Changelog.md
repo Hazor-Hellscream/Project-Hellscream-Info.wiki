@@ -2,7 +2,70 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.5 - Live Now
+## 0.1.5a Hotfix - [Live Now]
+
+### Paladin:
+- [Beacon of Light] and [Beacon of Faith] now usable on the same target simultaneously.
+
+### Dungeons:
+Auchindoun:
+- Tempt fix added to 4th [Soul Transporter].
+- 1st Boss working close to Blizzlike now.
+- 2nd Boss working close to Blizzlike now.
+- 3rd Boss working close to Blizzlike now.
+- 4th Boss working close to Blizzlike now.
+- All instance scripts have been linked to mobs/bosses/gameobjects.
+- Complete-able now with achievement for normal. 
+
+Everbloom:
+- 1st Boss working close to Blizzlike now.
+- 2nd Boss working close to Blizzlike now.
+- 3rd Boss working close to Blizzlike now.
+- 4th Boss working close to Blizzlike now.
+
+Iron Docks:
+- 1st Boss working close to Blizzlike now.
+- 2nd Boss working close to Blizzlike now.
+- 3rd Boss working close to Blizzlike now.
+- 4th Boss working close to Blizzlike now.
+- All instance scripts have been linked to mobs/bosses/gameobjects.
+- Complete-able now with achievement for normal. 
+
+Upper Blackrock Spire:
+- 1st Boss working at Blizzlike state now.
+- 2nd Boss working at Blizzlike state now.
+- Most instance scripts have been linked to mobs/bosses/gameobjects.
+-----------------------------------------------------------------------------------------------
+### To-do-list in 0.1.6: 
+
+Core:
+- Finish off rework of phasing and areatrigger systems around 90% completed.
+
+Dungeons:
+Auchindoun:
+- Fix 1st bosses Holy shield PoS ratio.
+- Add some missing spells/game objects to Auchindoun database.
+
+Everbloom:
+- Final Boss needs missing gameobject to teleport to him.
+
+Bloodmaul Slagmines:
+- Will start progression on polishing up this dungeon before next update.
+- Fix mobs that are green or wrong levels.
+- Remove some of the fire spawns as they are double spawned.
+
+Iron Docks:
+- Fix mechanics all of Iron Docks Bosses to Blizzlike. 
+- Fix 2nd Boss train mechanic.
+- Fix [Iron Star] npc.
+- Fix Bosses HP.
+- Fix all cannon triggers to work with 4th Boss script.
+- Fix machine gun turret script on 4th Boss.
+
+Upper Blackrock Spire:
+- Will fix 3rd/4th Bosses in as script is failing on 3rd boss fight.
+
+## 0.1.5
 
 ### Core:
 Fixed crash issue with unknown interrupt being called while player had movement allowed for spells e.g. Ice Floes.
@@ -50,18 +113,6 @@ Gorgrond
 - Fixed [Naielle's Watch] Bunny Phase setup.
 - Fixed Creature text upon completing [I Drew Aggro...culture] quest.
 -----------------------------------------------------------------------------------------------
-### To-do-list in 0.1.6: 
-
-Core:
-- Finish off rework of phasing and areatrigger systems around 90% completed.
-
-Dungeons:
-WoD-Auchindoun
-- Fix 1st bosses Holy shiled PoS ratio.
-- Add some missing spells/game objects to Auchindoun database.
-
-Bloodmaul:
-- Will start progression on polishing up this dungeon before next update.
 
 ## 0.1.4a
 
