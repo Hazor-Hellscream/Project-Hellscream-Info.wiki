@@ -65,6 +65,7 @@ Iron Docks:
 
 Upper Blackrock Spire:
 - Will fix 3rd/4th Bosses in as script is failing on 3rd boss fight.
+-----------------------------------------------------------------------------------------------
 
 ## 0.1.5
 
@@ -131,6 +132,7 @@ WoD-Auchindoun *Normal*
 - Fixed all issues with first 2 boss encounters, still needs mechanics adjusted.
 - Fixed 3rd boss to trigger spawn Blizzlike event/mechanics when all Pyromantics/Felguard mobs are cleared in 30 yards of boss portal.
 - Fixed 4th boss to trigger once all mini bosses cleared and soul transports used.
+-----------------------------------------------------------------------------------------------
 
 ## 0.1.4
 
@@ -160,6 +162,7 @@ WoD-Auchindoun *Normal*
 
 ### Phasing:
 - Fixed issue with Horde pre-quest chain creation of garrison, leaving player stuck in phase bug.
+-----------------------------------------------------------------------------------------------
 
 ## 0.1.3a
 
@@ -185,6 +188,7 @@ WoD-Auchindoun *Normal*
 
 ### World Bosses teleports fixed:
 - Supreme Lord Kazz.
+-----------------------------------------------------------------------------------------------
 
 ## 0.1.3
 
@@ -212,6 +216,7 @@ WoD-Auchindoun *Normal*
 
 ### Raid teleports added:
 - Blackrock Foundry fixed.
+-----------------------------------------------------------------------------------------------
 
 ## 0.1.2
 
@@ -237,6 +242,7 @@ WoD-Auchindoun *Normal*
 - Done some more overall phasing work in database.
 - Website has improvements also.
 - Lots of database fixes have been added also for all zones.
+-----------------------------------------------------------------------------------------------
 
 ## 0.1.0a
 
