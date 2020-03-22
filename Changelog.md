@@ -42,6 +42,7 @@ Core:
 - Finish off rework of phasing and areatrigger systems around 90% completed.
 
 Dungeons:
+
 Auchindoun:
 - Fix 1st bosses Holy shield PoS ratio.
 - Add some missing spells/game objects to Auchindoun database.
