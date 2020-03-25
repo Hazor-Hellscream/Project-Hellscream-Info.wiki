@@ -10,6 +10,7 @@
 
 ### Database:
 - Removed all Beta teleporter/booster/xp rate custom creatures in 1-60 [Live] realm.
+- Removed instance teleports to all 1-60 [Live] raids, will release raid teirs over time.
 
 ### Realm Changes:
 - 1-60 [Live]: 2x Rates Progression Realm:
