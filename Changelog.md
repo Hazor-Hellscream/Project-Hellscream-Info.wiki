@@ -9,6 +9,8 @@
 - Fixed 60-100 realm connection alongside 1-60 realm, so both can now run perfectly fine together. 
 
 ### Database:
+- Fixed most of the 1-60 Quest helper "quest_poi, quest_poi_points" should now be all updated.
+- Disabled The Dark Portal to Outland areatrigger_tele in 1-60 [Live] realm.
 - Removed all Beta teleporter/booster/xp rate custom creatures in 1-60 [Live] realm.
 - Removed instance teleports to all 1-60 [Live] raids, will release raid teirs over time.
 
