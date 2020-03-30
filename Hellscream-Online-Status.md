@@ -5,7 +5,9 @@
 - Online
 ## Bnet Server:
 - Online
-## World Server:
+## 1-60 World Server:
+- Online
+## 60-100 [QA+ Only] World Server:
 - Online
 ## Website Host: 
 - Online
