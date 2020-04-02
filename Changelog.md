@@ -2,7 +2,36 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.5a Hotfix - [Live Now]
+## 0.1.6 - [Live Now]
+
+### Cooking:
+- Fixed issue with Basic Campfire not spawning.
+
+### Core:
+- Implemented Spell Queue System.
+
+### Database:
+- Fixed far amount of guards in zones being hostile faction.
+- Fixed more SmartAI in Shadowglen quest chain. 
+- Fixed some creature spawns in Deathknell, and removed a npc in RFC that was a false trigger.
+- Disabled Undead starting spell "Rigor Mortis" until fixed.
+- Pathing added to Stormwind Guards/all npc's in Shadowmoon Valley "TBC".
+- Disabled The Dark Portal to Outland, until 1-70 progression on live realm.
+- Disabled Hellfire Ramparts, Blood Furnace, Slave Pens instances for 1-60 realm progression.
+
+### Priest:
+- Added in height adjustment to Leap of Faith. 
+
+### Warrior:
+- Shield Barrier damage absorption now calculated correctly.
+
+### Tons of quests, creatures and gameobjects fixes this update please read below.
+
+Fixed a fair amount in this update will be updating 0.1.6 changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
+- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+-----------------------------------------------------------------------------------------------
+
+## 0.1.5a Hotfix
 
 ### Core:
 - Fixed creature pull aggro radius/ratio to be more more Blizzlike 15% then it was prior to this update.
@@ -55,36 +84,6 @@ Upper Blackrock Spire:
 - 1st Boss working at Blizzlike state now.
 - 2nd Boss working at Blizzlike state now.
 - Most instance scripts have been linked to mobs/bosses/gameobjects.
------------------------------------------------------------------------------------------------
-### To-do-list in 0.1.6: 
-
-Core:
-- Finish off rework of phasing and areatrigger systems around 90% completed.
-
-### Dungeons:
-
-Auchindoun:
-- Fix 1st bosses Holy shield PoS ratio.
-- Add some missing spells/game objects to Auchindoun database.
-
-Everbloom:
-- Final Boss needs missing gameobject to teleport to him.
-
-Bloodmaul Slagmines:
-- Will start progression on polishing up this dungeon before next update.
-- Fix mobs that are green or wrong levels.
-- Remove some of the fire spawns as they are double spawned.
-
-Iron Docks:
-- Fix mechanics all of Iron Docks Bosses to Blizzlike. 
-- Fix 2nd Boss train mechanic.
-- Fix [Iron Star] npc.
-- Fix Bosses HP.
-- Fix all cannon triggers to work with 4th Boss script.
-- Fix machine gun turret script on 4th Boss.
-
-Upper Blackrock Spire:
-- Will fix 3rd/4th Bosses in as script is failing on 3rd boss fight.
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.5
@@ -296,3 +295,35 @@ WoD-Auchindoun *Normal*
 - Fixed an error if you deleted your character it would not free the name up after deletion.
 
 - Done some reworking to the Phasing, all phases will be working better now.
+-----------------------------------------------------------------------------------------------
+
+### To-do-list: 
+
+Core:
+- Finish off rework of phasing and areatrigger systems around 90% completed.
+
+### Dungeons:
+
+Auchindoun:
+- Fix 1st bosses Holy shield PoS ratio.
+- Add some missing spells/game objects to Auchindoun database.
+
+Everbloom:
+- Final Boss needs missing gameobject to teleport to him.
+
+Bloodmaul Slagmines:
+- Will start progression on polishing up this dungeon before next update.
+- Fix mobs that are green or wrong levels.
+- Remove some of the fire spawns as they are double spawned.
+
+Iron Docks:
+- Fix mechanics all of Iron Docks Bosses to Blizzlike. 
+- Fix 2nd Boss train mechanic.
+- Fix [Iron Star] npc.
+- Fix Bosses HP.
+- Fix all cannon triggers to work with 4th Boss script.
+- Fix machine gun turret script on 4th Boss.
+
+Upper Blackrock Spire:
+- Will fix 3rd/4th Bosses in as script is failing on 3rd boss fight.
+-----------------------------------------------------------------------------------------------
