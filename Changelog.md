@@ -11,6 +11,7 @@
 - Creatures won't attack with offhand while using shields or off-hands.
 - Creature.normal.spellpower.base nerfed by 35%.
 - Creature.aggro.ratio.base nerfed by 5%
+- Implemented .world command for world chat.
 
 ### Database:
 - Northshire rework & some Elwynn Forest NPCs.
@@ -19,10 +20,15 @@
 - All Northrend transports disabled. 
 - Shadowmoon valley [WoD] lots of updates.
 - Blasted Lands (WoD Pre-Patch) fixes.
-- First stages of World_chat added will be finished in 0.1.7.
 
 ### Hunter:
 - Fixed Feign Death. 
+
+### Rogue:
+- Fixed all issues with Blade Flurry.
+
+### Warlock:
+- Fixed issue where Demonic Circle portal had no visual.
 
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.6z changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
