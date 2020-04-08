@@ -6,7 +6,7 @@
 ## Bnet Server:
 - Online
 ## 1-60 Live World Server:
-- Offline - Doing updates to server, and pushing some changes to make it at 0.1.6a stage, Downtime 15mins-1hour.
+- Offline - Downtime another 30mins.
 ## 90-100 [QA+ Only] World Server:
 - Online
 ## Website Host: 
