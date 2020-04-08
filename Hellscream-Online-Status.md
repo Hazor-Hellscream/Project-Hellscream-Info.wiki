@@ -6,7 +6,7 @@
 ## Bnet Server:
 - Online
 ## 1-60 Live World Server:
-- Offline - Downtime another 30mins.
+- Online
 ## 90-100 [QA+ Only] World Server:
 - Online
 ## Website Host: 
