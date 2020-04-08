@@ -2,7 +2,34 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.6 - [Live Now]
+## 0.1.6a - [Live Now]
+
+### Core:
+- Fix issues with Clipping in regards to buffs and debuffs.
+- Adjusted DoTs to no longer clip.
+- Fixed all channeled spells.
+- Creatures won't attack with offhand while using shields or off-hands.
+- Creature.normal.spellpower.base nerfed by 35%.
+- Creature.aggro.ratio.base nerfed by 5%
+
+### Database:
+- Northshire rework & some Elwynn Forest NPCs.
+- Blasted Lands (Shattered Beachhead).
+- Scholomance Area Fixes, added teleporter visual, switched from Old map to New one.
+- All Northrend transports disabled. 
+- Shadowmoon valley [WoD] lots of updates.
+- Blasted Lands (WoD Pre-Patch) fixes.
+- First stages of World_chat added will be finished in 0.1.7.
+
+### Hunter:
+- Fixed Feign Death. 
+
+### Tons of quests, creatures and gameobjects fixes this update please read below.
+Fixed a fair amount in this update will be updating 0.1.6z changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
+- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+-----------------------------------------------------------------------------------------------
+
+## 0.1.6
 
 ### Cooking:
 - Fixed issue with Basic Campfire not spawning.
@@ -24,11 +51,6 @@
 
 ### Warrior:
 - Shield Barrier damage absorption now calculated correctly.
-
-### Tons of quests, creatures and gameobjects fixes this update please read below.
-
-Fixed a fair amount in this update will be updating 0.1.6 changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
-- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.5a Hotfix
