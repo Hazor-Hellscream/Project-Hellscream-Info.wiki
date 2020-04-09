@@ -12,6 +12,9 @@
 - Creature.normal.spellpower.base nerfed by 35%.
 - Creature.aggro.ratio.base nerfed by 5%
 - Implemented .world command for world chat.
+- Did a rework on Ragnaros in MC.
+- Implemented classic pvp title system.
+- Fixed teleporter to work for UBRS.
 
 ### Database:
 - Northshire rework & some Elwynn Forest NPCs.
@@ -20,6 +23,9 @@
 - All Northrend transports disabled. 
 - Shadowmoon valley [WoD] lots of updates.
 - Blasted Lands (WoD Pre-Patch) fixes.
+- Fixed issues with alliance legacy vendor.
+- Deathknell reworked.
+- Most guards scripted/smartAI.
 
 ### Hunter:
 - Fixed Feign Death. 
