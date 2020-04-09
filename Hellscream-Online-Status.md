@@ -4,13 +4,13 @@
 ## Dedicated Server:
 - Offline - Due to dedicated host issues, resolving with the tech support now.
 ## Bnet Server:
-- Online
+- Offline - Due to dedicated host issues, resolving with the tech support now.
 ## 1-60 Live World Server:
 - Offline - Due to dedicated host issues, resolving with the tech support now.
 ## 90-100 [QA+ Only] World Server:
 - Offline - Due to dedicated host issues, resolving with the tech support now.
 ## Website Host: 
-- Offline - Due to dedicated host issues, resolving with the tech support now.
+- Offline - Due to links to mySQL witch is offline because dedicated server host mySQL.
 --------------------------------------
 ## Last World Server Crash:
 - 03/17/2020 - @ 6:12am.
