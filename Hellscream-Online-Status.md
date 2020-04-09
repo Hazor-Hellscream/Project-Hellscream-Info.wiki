@@ -6,7 +6,7 @@
 ## Bnet Server:
 - Online
 ## 1-60 Live World Server:
-- Online
+- Offline - Due to dedicated host issues, resolving with the tech support now.
 ## 90-100 [QA+ Only] World Server:
 - Online
 ## Website Host: 
