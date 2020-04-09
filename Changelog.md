@@ -11,7 +11,6 @@
 - Creatures won't attack with offhand while using shields or off-hands.
 - Creature.normal.spellpower.base nerfed by 35%.
 - Creature.aggro.ratio.base nerfed by 5%
-- Implemented .world command for world chat.
 - Did a rework on Ragnaros in MC.
 - Implemented classic pvp title system.
 - Fixed teleporter to work for UBRS.
