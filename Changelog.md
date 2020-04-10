@@ -44,6 +44,7 @@
 - Deathknell reworked.
 - Most guards scripted/smartAI.
 - Core ragers removed from MC.
+- Sergeant Major Clate <Legacy Armor Quartermaster> missing items added [No Monk Items] though as they were never made by Blizzard.
 
 ### Hunter:
 - Fixed Feign Death. 
