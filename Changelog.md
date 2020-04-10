@@ -60,10 +60,6 @@
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
 - https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
-
-### Closes Issues:
-- [#744](https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues/744)
-- [#745](https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues/745)
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.6
