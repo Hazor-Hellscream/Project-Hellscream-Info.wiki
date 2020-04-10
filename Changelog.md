@@ -29,9 +29,10 @@
 - Creatures won't attack with offhand while using shields or off-hands.
 - Creature.normal.spellpower.base nerfed by 35%.
 - Creature.aggro.ratio.base nerfed by 5%
-- Did a rework on Ragnaros in MC.
-- Implemented classic pvp title system.
-- Fixed teleporter to work for UBRS.
+- Did a rework on Ragnaros in MC added Movement_root like Blizzlike.
+- Implemented classic PvP title system.
+- Fixed Teleporter to work for UBRS outside the entrance.
+- Implemented basic .world chat, will do some updates on this in 0.1.7.
 
 ### Database:
 - Northshire rework & some Elwynn Forest NPCs.
@@ -58,6 +59,9 @@
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
 - https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+
+### Closes Issues:
+https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues/745
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.6
