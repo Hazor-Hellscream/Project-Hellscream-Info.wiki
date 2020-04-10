@@ -46,6 +46,7 @@
 - Most guards scripted/smartAI.
 - Core ragers removed from MC.
 - Sergeant Major Clate <Legacy Armor Quartermaster> missing items added [No Monk Items] though as they were never made by Blizzard.
+- Fixed issue where some trainers would charge 1000g for dual spec instead of 10g.
 
 ### Hunter:
 - Fixed Feign Death. 
