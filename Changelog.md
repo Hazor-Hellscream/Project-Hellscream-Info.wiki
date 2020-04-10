@@ -6,7 +6,7 @@
 
 
 ### Classic Style Reward Title PvP System
-Honor Kills
+- Honor Kills
       -  RANK_1  = 50,
       -  RANK_2  = 100,
       -  RANK_3  = 500,
