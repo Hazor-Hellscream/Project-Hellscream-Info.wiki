@@ -4,6 +4,23 @@
 
 ## 0.1.6a - [Live Now]
 
+
+### Classic Style Reward Title PvP System
+      -  RANK_1  = 50,
+      -  RANK_2  = 100,
+      -  RANK_3  = 500,
+      -  RANK_4  = 1000,
+      -  RANK_5  = 2000,
+      -  RANK_6  = 4000,
+      -  RANK_7  = 5000,
+      -  RANK_8  = 6000,
+      -  RANK_9  = 8000,
+      -  RANK_10 = 10000,
+      -  RANK_11 = 12500,
+      -  RANK_12 = 15000,
+      -  RANK_13 = 20000,
+      -  RANK_14 = 25000
+
 ### Core:
 - Fix issues with Clipping in regards to buffs and debuffs.
 - Adjusted DoTs to no longer clip.
@@ -25,6 +42,7 @@
 - Fixed issues with alliance legacy vendor.
 - Deathknell reworked.
 - Most guards scripted/smartAI.
+- Core ragers removed from MC.
 
 ### Hunter:
 - Fixed Feign Death. 
