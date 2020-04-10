@@ -61,7 +61,7 @@ Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to
 - https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
 
 ### Closes Issues:
-https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues/745
+- #745
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.6
