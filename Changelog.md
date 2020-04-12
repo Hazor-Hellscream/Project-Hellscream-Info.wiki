@@ -6,9 +6,9 @@
 
 ### Core:
 - Implemented Mercenary system. [Battlegrounds]
-- Fixed Ragnaros with more updates added to phases, and movement.
-- Started work on Smoothing waypoint transition's.
-- Stuck in Combat bug fixes.
+- Ragnaros has received major updates for its encounter.
+- Smooth pathing transition has been started.
+- Fixed most of stuck in combat bugs.
 - Units in evade mode will no longer gain aggro.
 - Gobjects invisibility check fix. 
 - Implement CMSG_CANCEL_QUEUED_SPELL.
