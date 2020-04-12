@@ -2,8 +2,32 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.6a - [Live Now]
+## 0.1.7 - [Coming Soon]
 
+### Core:
+- Implemented Mercenary system. [Battlegrounds]
+- Fixed Ragnaros with more updates added to phases, and movement.
+- Started work on Smoothing waypoint transition's.
+- Stuck in Combat bug fixes.
+- Units in evade mode will no longer gain aggro.
+- Gobjects invisibility check fix. 
+- Implement CMSG_CANCEL_QUEUED_SPELL.
+- Fixed CMSG_SET_USING_PARTY_GARRISON.
+- Fixed dual spec cost via rogue trainers. 
+
+### Database:
+- Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
+- Reworked Waypoint_data table.
+- Loramus The Defiled level fix.
+- Onxyia's Lair release and nerfed loot, level, hp, and scripts.
+- Vordrassil Spawns Reworked.
+- Stormwind City Pathing 98% implemented.
+- Redridge Mountains Pathing 99% implemented.
+- Some Default Greetings adjustment npc_text.
+- Moonglade ward pathing.
+
+ 
+## 0.1.6a - [Live Now]
 
 ### Classic Style Reward Title PvP System - Honor Kills
 
