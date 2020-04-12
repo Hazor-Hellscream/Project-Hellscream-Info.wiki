@@ -2,7 +2,7 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.7 - [Coming Soon]
+## 0.1.7 - [Live Now]
 
 ### Core:
 - Implemented Mercenary system. [Battlegrounds]
@@ -38,7 +38,7 @@ Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to
 - https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
 -----------------------------------------------------------------------------------------------
  
-## 0.1.6a - [Live Now]
+## 0.1.6a
 
 ### Classic Style Reward Title PvP System - Honor Kills
 
