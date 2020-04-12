@@ -15,6 +15,13 @@
 - Fixed CMSG_SET_USING_PARTY_GARRISON.
 - Fixed dual spec cost via rogue trainers. 
 
+### Spells:
+
+- Fix all issues with Far Sight
+- Fix all issues with Eagle Eye
+- Fix issue where Chi Wave would bounce to targets under crowd-control effects
+- Fix issue where player could control their character while feared or mind controlled
+
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
 - Reworked Waypoint_data table.
