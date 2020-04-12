@@ -26,6 +26,10 @@
 - Some Default Greetings adjustment npc_text.
 - Moonglade ward pathing.
 
+### Tons of quests, creatures and gameobjects fixes this update please read below.
+Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
+- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+-----------------------------------------------------------------------------------------------
  
 ## 0.1.6a - [Live Now]
 
@@ -80,10 +84,6 @@
 
 ### Warlock:
 - Fixed issue where Demonic Circle portal had no visual.
-
-### Tons of quests, creatures and gameobjects fixes this update please read below.
-Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
-- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.6
