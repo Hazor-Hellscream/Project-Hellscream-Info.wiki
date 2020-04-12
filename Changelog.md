@@ -17,10 +17,10 @@
 
 ### Spells:
 
-- Fix all issues with Far Sight
-- Fix all issues with Eagle Eye
-- Fix issue where Chi Wave would bounce to targets under crowd-control effects
-- Fix issue where player could control their character while feared or mind controlled
+- Fix all issues with Far Sight.
+- Fix all issues with Eagle Eye.
+- Fix issue where Chi Wave would bounce to targets under crowd-control effects.
+- Fix issue where player could control their character while feared or mind controlled.
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
