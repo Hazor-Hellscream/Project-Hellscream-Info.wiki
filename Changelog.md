@@ -11,8 +11,7 @@
 - Fixed most of stuck in combat bugs.
 - Units in evade mode will no longer gain aggro.
 - Gobjects invisibility check fix. 
-- Implement CMSG_CANCEL_QUEUED_SPELL.
-- Fixed CMSG_SET_USING_PARTY_GARRISON.
+- Implement missing system for canceling queued spell - Usage: /cancelqueuedspell or /cqs - Cancels the currently queued spell
 - Fixed dual spec cost via rogue trainers. 
 
 ### Spells:
