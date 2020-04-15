@@ -5,28 +5,28 @@
 ## 0.1.7 - [Live Now]
 
 ### Battlegrounds:
-Min Players Per Team - Name
-      -  1 - Alterac Valley,
-      -  1 - Warsong Gulch,
-      -  1 - Arathi Basin,
-      -  1 - Eye of The Storm,
-      -  1 - Nagrand Arena,
-      -  1 - Blades's Edge Arena,
-      -  1 - All Arena,
-      -  1 - Ruins of Lordaeron,
-      -  1 - Strand of the Ancients,
-      -  1 - Dalaran Sewers,
-      -  1 - The Ring of Valor (Disabled),
-      -  1 - Isle of Conquest (Disabled),
-      -  1 - Random battleground,
-      -  1 - Kotmogu's temple,
-      -  1 - SilverShard Mines,
-      -  1 - Twin Peaks,
-      -  1 - Battle for Gilneas,
-      -  1 - Tol'Viron Arena,
-      -  1 - Deepwind Gorge,
-      -  1 - The Tiger's Peak,
-      -  10 - Rated Battleground 10v10
+      -  Min Number Players Required to Start - Battleground Name,
+      -  2 - Alterac Valley,
+      -  2 - Warsong Gulch,
+      -  2 - Arathi Basin,
+      -  2 - Eye of The Storm,
+      -  2 - Nagrand Arena,
+      -  2 - Blades's Edge Arena,
+      -  2 - All Arena,
+      -  2 - Ruins of Lordaeron,
+      -  2 - Strand of the Ancients,
+      -  2 - Dalaran Sewers,
+      -  2 - The Ring of Valor (Disabled),
+      -  2 - Isle of Conquest (Disabled),
+      -  2 - Random battleground,
+      -  2 - Kotmogu's temple,
+      -  2 - SilverShard Mines,
+      -  2 - Twin Peaks,
+      -  2 - Battle for Gilneas,
+      -  2 - Tol'Viron Arena,
+      -  2 - Deepwind Gorge,
+      -  2 - The Tiger's Peak,
+      -  20 - Rated Battleground 10v10
 
 
 ### Core:
