@@ -26,7 +26,7 @@
 - "1"	"Tol'Viron Arena",
 - "1"	"Deepwind Gorge",
 - "1"	"The Tiger's Peak",
-- "10"	"Rated Battleground 10v10",
+- "10"	"Rated Battleground 10v10"
 
 
 ### Core:
