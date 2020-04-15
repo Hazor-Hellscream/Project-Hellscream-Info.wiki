@@ -36,8 +36,13 @@
 - Fixed most of stuck in combat bugs.
 - Units in evade mode will no longer gain aggro.
 - Gobjects invisibility check fix. 
-- Implement missing system for canceling queued spell - Usage: /cancelqueuedspell or /cqs - Cancels the currently queued spell
+- Implement missing system for canceling queued spell - Usage: /cancelqueuedspell or /cqs - Cancels the currently queued spell.
 - Fixed dual spec cost via rogue trainers. 
+- Combo points aren't consumed when you miss a finisher anymore.
+- Remove applied auras on cast.
+- Fixed issue where some spells wouldn't set player PvP Enabled.
+- Prevented cheat used with Heroic Strike and Cleave by using macro.
+- Adjustments to Blasted Lands script.
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
@@ -52,12 +57,22 @@
 - Nerfed Onyixa's overall damage by 9% on release and another 11% 24 hours after release, making it a total of 20% nerf added.
 - Buffed Ragnaros by 7.5% to overall damage.
 - Made all monks be able to use either rogue of druid lvl 60 pvp gear for alliance and horde.
+- Fixed Dustwraith causing combat issues.
+
+### Implemented Glyphs:
+* Stampede pets can no longer use spells.
+* Fixed an exploit with potions.
+* Fix some issues with instant casts.
+* Fix couple issues with Glyph of Water Elemental.
+* Fix server-side update with creature turn while casting.
 
 ### Spells:
 - Fix all issues with Far Sight.
 - Fix all issues with Eagle Eye.
 - Fix issue where Chi Wave would bounce to targets under crowd-control effects.
 - Fix issue where player could control their character while feared or mind controlled.
+- Fixed Shadowmeld.
+- Fixed all issues with Ice Floes
 
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.7 changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
