@@ -43,6 +43,7 @@
 - Fixed issue where some spells wouldn't set player PvP Enabled.
 - Prevented cheat used with Heroic Strike and Cleave by using macro.
 - Adjustments to Blasted Lands script.
+- Rewrote creature aggro radius calculation closer to blizzlike.
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
@@ -59,6 +60,8 @@
 - Made all monks be able to use either rogue of druid lvl 60 pvp gear for alliance and horde.
 - Fixed Dustwraith causing combat issues.
 - Fixed all Onyxia's Lair mobs spawns.
+- Fixed all Molten Core spawns/Changed Ragnaros back to classic model.
+- Fixed Major Domo spawn in MC.
 
 ### Implemented Glyphs:
 * Stampede pets can no longer use spells.
