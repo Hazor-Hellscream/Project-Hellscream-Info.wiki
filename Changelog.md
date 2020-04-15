@@ -4,6 +4,31 @@
 
 ## 0.1.7 - [Live Now]
 
+### Battlegrounds:
+"Min Players" - "Name"
+"1"	"Alterac Valley (Disabled)"
+"1"	"Warsong Gulch"
+"1"	"Arathi Basin"
+"1"	"Eye of The Storm"
+"1"	"Nagrand Arena"
+"1"	"Blades's Edge Arena"
+"1"	"All Arena"
+"1"	"Ruins of Lordaeron"
+"1"	"Strand of the Ancients"
+"1"	"Dalaran Sewers"
+"1"	"The Ring of Valor (Disabled)"
+"1"	"Isle of Conquest (Disabled)"
+"1"	"Random battleground"
+"1"	"Kotmogu's temple"
+"1"	"SilverShard Mines"
+"1"	"Twin Peaks"
+"1"	"Battle for Gilneas"
+"1"	"Tol'Viron Arena"
+"1"	"Deepwind Gorge"
+"1"	"The Tiger's Peak"
+"10"	"Rated Battleground 10v10"
+
+
 ### Core:
 - Implemented Mercenary system. [Battlegrounds]
 - Ragnaros has received major updates for its encounter.
@@ -13,13 +38,6 @@
 - Gobjects invisibility check fix. 
 - Implement missing system for canceling queued spell - Usage: /cancelqueuedspell or /cqs - Cancels the currently queued spell
 - Fixed dual spec cost via rogue trainers. 
-
-### Spells:
-
-- Fix all issues with Far Sight.
-- Fix all issues with Eagle Eye.
-- Fix issue where Chi Wave would bounce to targets under crowd-control effects.
-- Fix issue where player could control their character while feared or mind controlled.
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
@@ -31,6 +49,15 @@
 - Redridge Mountains Pathing 99% implemented.
 - Some Default Greetings adjustment npc_text.
 - Moonglade ward pathing.
+- Nerfed Onyixa's overall damage by 9% on release and another 9% 24 hours after release, making it a total of 19% nerf added.
+- Buffed Ragnaros by 7.5% to overall damage.
+- Made all monks be able to use either rogue of druid lvl 60 pvp gear for alliance and horde.
+
+### Spells:
+- Fix all issues with Far Sight.
+- Fix all issues with Eagle Eye.
+- Fix issue where Chi Wave would bounce to targets under crowd-control effects.
+- Fix issue where player could control their character while feared or mind controlled.
 
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.6a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
