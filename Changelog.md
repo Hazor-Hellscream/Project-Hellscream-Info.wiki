@@ -6,7 +6,7 @@
 
 ### Battlegrounds:
 "Min Players Per Team" - "Name"
-- "1"	"Alterac Valley (Disabled)"
+- "1"	"Alterac Valley"
 - "1"	"Warsong Gulch"
 - "1"	"Arathi Basin"
 - "1"	"Eye of The Storm"
