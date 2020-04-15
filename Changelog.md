@@ -5,7 +5,7 @@
 ## 0.1.7 - [Live Now]
 
 ### Battlegrounds:
-- "Min Players Per Team" - "Name"
+"Min Players Per Team" - "Name"
 - "1"	"Alterac Valley (Disabled)"
 - "1"	"Warsong Gulch"
 - "1"	"Arathi Basin"
