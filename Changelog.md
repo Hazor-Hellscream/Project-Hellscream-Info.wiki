@@ -39,6 +39,7 @@
 - Combo points aren't consumed when you miss a finisher anymore.
 - Adjustments to Blasted Lands script.
 - Rewrote creature aggro radius calculation closer to blizzlike.
+- Combo points are now consumed only on hit
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
@@ -65,7 +66,7 @@
 - Fix all issues with Eagle Eye.
 - Fix issue where Chi Wave would bounce to targets under crowd-control effects.
 - Fix issue where player could control their character while feared or mind controlled.
-- Fixed Shadowmeld.
+- Implemented blizzlike Shadowmeld - now able to "'meld" an incoming spell which nullifies the effect
 - Fixed all issues with Ice Floes.
 - Prevented cheat used with Heroic Strike and Cleave by using macro.
 - Remove applied auras on cast.
