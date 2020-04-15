@@ -72,7 +72,7 @@
 - Fix issue where Chi Wave would bounce to targets under crowd-control effects.
 - Fix issue where player could control their character while feared or mind controlled.
 - Fixed Shadowmeld.
-- Fixed all issues with Ice Floes
+- Fixed all issues with Ice Floes.
 
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.7 changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
