@@ -39,7 +39,6 @@
 - Combo points aren't consumed when you miss a finisher anymore.
 - Adjustments to Blasted Lands script.
 - Rewrote creature aggro radius calculation closer to blizzlike.
-- Combo points are now consumed only on hit
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
