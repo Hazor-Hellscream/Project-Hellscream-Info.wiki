@@ -39,6 +39,8 @@
 - Combo points aren't consumed when you miss a finisher anymore.
 - Adjustments to Blasted Lands script.
 - Rewrote creature aggro radius calculation closer to blizzlike.
+- Fix server-side update with creature turn while casting.
+- Fix some issues with instant casts.
 
 ### Database:
 - Elwynn Forest Rework - NPC Pathing - Northshire 99% blizzlike, only Brother Paxton script left.
@@ -55,9 +57,7 @@
 ### Spells and glyphs:
 - Stampede pets can no longer use spells.
 - Fixed an exploit with potions.
-- Fix some issues with instant casts.
 - Fix couple issues with Glyph of Water Elemental.
-- Fix server-side update with creature turn while casting.
 - Fix issue where spells could break vanish in certain circumstances
 - Implement Glyph of the Falling Avenger
 - Implement Glyph of Tranquil Grip
@@ -69,7 +69,7 @@
 - Fixed all issues with Ice Floes.
 - Prevented cheat used with Heroic Strike and Cleave by using macro.
 - Remove applied auras on cast.
-- Fixed issue where some spells wouldn't set player PvP Enabled.
+- Fixed issue where some spells wouldn't set player PvP Enabled. (Chi Wave / Renewing Mist)
 
 ### Onyxia's Lair [ONY] 40man Raid:
 - Disabled [SetInCombatWithZone] on Onyxia as it is not Blizzlike anymore.
