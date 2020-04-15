@@ -49,7 +49,7 @@
 - Redridge Mountains Pathing 99% implemented.
 - Some Default Greetings adjustment npc_text.
 - Moonglade ward pathing.
-- Nerfed Onyixa's overall damage by 9% on release and another 9% 24 hours after release, making it a total of 19% nerf added.
+- Nerfed Onyixa's overall damage by 9% on release and another 11% 24 hours after release, making it a total of 20% nerf added.
 - Buffed Ragnaros by 7.5% to overall damage.
 - Made all monks be able to use either rogue of druid lvl 60 pvp gear for alliance and horde.
 
