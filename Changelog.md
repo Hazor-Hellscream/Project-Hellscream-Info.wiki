@@ -52,12 +52,24 @@
 - Made all monks be able to use either rogue of druid lvl 60 pvp gear for alliance and horde.
 - Fixed Dustwraith causing combat issues.
 
-### Implemented Glyphs:
+### Spells and glyphs:
 - Stampede pets can no longer use spells.
 - Fixed an exploit with potions.
 - Fix some issues with instant casts.
 - Fix couple issues with Glyph of Water Elemental.
 - Fix server-side update with creature turn while casting.
+- Fix issue where spells could break vanish in certain circumstances
+- Implement Glyph of the Falling Avenger
+- Implement Glyph of Tranquil Grip
+- Fix all issues with Far Sight.
+- Fix all issues with Eagle Eye.
+- Fix issue where Chi Wave would bounce to targets under crowd-control effects.
+- Fix issue where player could control their character while feared or mind controlled.
+- Fixed Shadowmeld.
+- Fixed all issues with Ice Floes.
+- Prevented cheat used with Heroic Strike and Cleave by using macro.
+- Remove applied auras on cast.
+- Fixed issue where some spells wouldn't set player PvP Enabled.
 
 ### Onyxia's Lair [ONY] 40man Raid:
 - Disabled [SetInCombatWithZone] on Onyxia as it is not Blizzlike anymore.
@@ -71,17 +83,6 @@
 - Fixed Major Domo spawn in MC.
 - Buffed Ragnaros by 7.5% to overall damage.
 - Ragnaros has received major updates for its encounter.
-
-### Spells:
-- Fix all issues with Far Sight.
-- Fix all issues with Eagle Eye.
-- Fix issue where Chi Wave would bounce to targets under crowd-control effects.
-- Fix issue where player could control their character while feared or mind controlled.
-- Fixed Shadowmeld.
-- Fixed all issues with Ice Floes.
-- Prevented cheat used with Heroic Strike and Cleave by using macro.
-- Remove applied auras on cast.
-- Fixed issue where some spells wouldn't set player PvP Enabled.
 
 ### Tons of quests, creatures and gameobjects fixes this update please read below.
 Fixed a fair amount in this update will be updating 0.1.7 changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
