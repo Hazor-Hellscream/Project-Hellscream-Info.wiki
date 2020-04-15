@@ -58,6 +58,7 @@
 - Buffed Ragnaros by 7.5% to overall damage.
 - Made all monks be able to use either rogue of druid lvl 60 pvp gear for alliance and horde.
 - Fixed Dustwraith causing combat issues.
+- Fixed all Onyxia's Lair mobs spawns.
 
 ### Implemented Glyphs:
 * Stampede pets can no longer use spells.
