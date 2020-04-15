@@ -6,27 +6,27 @@
 
 ### Battlegrounds:
 "Min Players Per Team" - "Name"
-- "1"	"Alterac Valley",
-- "1"	"Warsong Gulch",
-- "1"	"Arathi Basin",
-- "1"	"Eye of The Storm",
-- "1"	"Nagrand Arena",
-- "1"	"Blades's Edge Arena",
-- "1"	"All Arena",
-- "1"	"Ruins of Lordaeron",
-- "1"	"Strand of the Ancients",
-- "1"	"Dalaran Sewers",
-- "1"	"The Ring of Valor (Disabled)",
-- "1"	"Isle of Conquest (Disabled)",
-- "1"	"Random battleground",
-- "1"	"Kotmogu's temple",
-- "1"	"SilverShard Mines",
-- "1"	"Twin Peaks",
-- "1"	"Battle for Gilneas",
-- "1"	"Tol'Viron Arena",
-- "1"	"Deepwind Gorge",
-- "1"	"The Tiger's Peak",
-- "10"	"Rated Battleground 10v10"
+          - "1"	"Alterac Valley",
+          - "1"	"Warsong Gulch",
+          - "1"	"Arathi Basin",
+          - "1"	"Eye of The Storm",
+          - "1"	"Nagrand Arena",
+          - "1"	"Blades's Edge Arena",
+          - "1"	"All Arena",
+          - "1"	"Ruins of Lordaeron",
+          - "1"	"Strand of the Ancients",
+          - "1"	"Dalaran Sewers",
+          - "1"	"The Ring of Valor (Disabled)",
+          - "1"	"Isle of Conquest (Disabled)",
+          - "1"	"Random battleground",
+          - "1"	"Kotmogu's temple",
+          - "1"	"SilverShard Mines",
+          - "1"	"Twin Peaks",
+          - "1"	"Battle for Gilneas",
+          - "1"	"Tol'Viron Arena",
+          - "1"	"Deepwind Gorge",
+          - "1"	"The Tiger's Peak",
+          - "10"	"Rated Battleground 10v10"
 
 
 ### Core:
