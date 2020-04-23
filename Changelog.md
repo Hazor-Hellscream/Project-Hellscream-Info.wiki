@@ -47,7 +47,7 @@
 - Lieutenant Sanders Noose causing nearby players to crash - fixed. Reworked the entire mechanics and behavior of the creature - now completely blizzlike, including nearby creatures.
 - Death's Step Miscreation creature has been fixed and made blizzlike.
 - Hampering their Escape quest has been fixed.
-- Calming the Kodo quest has been fixed and made blizzlike.
+- Calming the Kodo quest has been fixed and made blizzlike. - Soothing Broth item and the spell now work correctly.
 - The Foot of the Citadel quest has been fixed, scripted and made blizzlike.
 - Implemented script for the exorcism of colonel jules quest.
 - Into the world of spirits quest has been fixed.
@@ -105,7 +105,6 @@
 - Fixed Eminence's visual and mechanic.
 - Fixed Jade Serpent Statue turning (orientation) to targets issue.
 - Soothing Mist (statue) added missing healing.
-- Fixed Soothing Broth item quest's spell.
 - Fixed missing Shadowfiend aura.
 - Fixed Feral Spirits causing the server to crash.
 - Fixed Penance for Priests.
