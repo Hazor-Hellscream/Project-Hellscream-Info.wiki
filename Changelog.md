@@ -108,7 +108,6 @@
 - Fixed missing Shadowfiend aura.
 - Fixed Feral Spirits causing the server to crash.
 - Fixed Penance for Priests.
-- Stampede pets fixed and can no longer use spells.
 
 ### Blackwing Lair [BWL] 40man Raid:
 - Fixed all crash issues with all bosses.
