@@ -2,7 +2,63 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.7 - [Live Now]
+## 0.1.7a - [Live Now]
+
+### Disabled - Battlegrounds:
+
+      -  2 - Warsong Gulch, - Due to crashes.
+      -  2 - Eye of The Storm,- Due to crashes.
+      -  2 - Ruins of Lordaeron,
+      -  2 - Strand of the Ancients,
+      -  2 - Dalaran Sewers,
+      -  2 - Kotmogu's temple,
+      -  2 - SilverShard Mines,
+      -  2 - Twin Peaks,
+      -  2 - Battle for Gilneas,
+      -  2 - Tol'Viron Arena,
+      -  2 - Deepwind Gorge,
+      -  2 - The Tiger's Peak,
+      -  20 - Rated Battleground 10v10
+
+### Core:
+- Implemented Death Knights based upon this poll https://www.strawpoll.me/19829435. [Classes]
+- Updated world chat to world from commands of .chat, .w, .world also updated the overall script.
+- Some updates added to HFC scripts, and restructure.
+- Implemented new core scripts for Deepholm.cpp - Work In Progress.
+- Blasted Lands - Work In Progress - Implemented Phasing System for Old Blasted Lands and Scripted.
+- Item's Resto T18 (2) part fixed, Resto T18 (4) part fixed, Enhancement T18 (2) part fixed.
+- Fixed issues regarding Completeing Quests would bug out UI.
+
+### Database:
+- Fixed up Death Knights to start with hearthstone/runeforging spell have placed a rune forge in Stormwind/Orgrimmar.
+- Removed error where some chars still had x6 rates from dbl xp.
+- Fixed Canyon Chase - Horde and Alliance - Quest script.
+- Potential Fix for Proving Pit quest.
+- Teldrassil - Shade of Kaldorei Quest Chain made Blizzlike and Pathing for some of the Darnassus Hippogryph Riders and fixed their health.
+- Implemented Pathing for countless rares and creatures all over the game, implemented their mechanics and finished pathing nearly all Stormwind Gryphon Riders.
+- Stormshield Pathing - Implemented pathing for some creatures.
+- Fixed Dolanaar Delivery Quest.
+- Fixed All Teldrassil Moonwell Quests - 99% blizzlike.
+- Fixed some more crashing errors. 
+
+
+### Spells and Glyphs:
+- Soothing Mist (statue) added missing healing.
+
+
+### Blackwing Lair [BWL] 40man Raid:
+- Fixed all crash issues with all bosses.
+- Fixed all Blackwing lair mobs dmg/spawns still needs some work.
+- All bosses working bar the first bosses egg phase.
+- Finished off Blackwing Lair Scripts bar first boss.
+
+
+### Tons of quests, creatures and gameobjects fixes this update please read below.
+Fixed a fair amount in this update will be updating 0.1.7a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
+- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+-----------------------------------------------------------------------------------------------
+
+## 0.1.7
 
 ### Battlegrounds:
       -  Min Number Players Required to Start - Battleground Name,
@@ -83,10 +139,6 @@
 - Fixed Major Domo spawn in MC.
 - Buffed Ragnaros by 7.5% to overall damage.
 - Ragnaros has received major updates for its encounter.
-
-### Tons of quests, creatures and gameobjects fixes this update please read below.
-Fixed a fair amount in this update will be updating 0.1.7 changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
-- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
 -----------------------------------------------------------------------------------------------
  
 ## 0.1.6a
