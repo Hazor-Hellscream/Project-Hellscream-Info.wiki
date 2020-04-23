@@ -4,22 +4,6 @@
 
 ## 0.1.7a - [Live Now]
 
-### Disabled - Battlegrounds:
-
-      -  2 - Warsong Gulch, - Due to crashes.
-      -  2 - Eye of The Storm,- Due to crashes.
-      -  2 - Ruins of Lordaeron,
-      -  2 - Strand of the Ancients,
-      -  2 - Dalaran Sewers,
-      -  2 - Kotmogu's temple,
-      -  2 - SilverShard Mines,
-      -  2 - Twin Peaks,
-      -  2 - Battle for Gilneas,
-      -  2 - Tol'Viron Arena,
-      -  2 - Deepwind Gorge,
-      -  2 - The Tiger's Peak,
-      -  20 - Rated Battleground 10v10
-
 ### Core:
 - Implemented Death Knights based upon this poll https://www.strawpoll.me/19829435. [Classes]
 - Updated world chat to world from commands of .chat, .w, .world also updated the overall script.
@@ -40,10 +24,42 @@
 - Fixed Dolanaar Delivery Quest.
 - Fixed All Teldrassil Moonwell Quests - 99% blizzlike.
 - Fixed some more crashing errors. 
+- Reworked Gorat's Vengeance Quest - Ashenvale.
+- Ashenvale - Added lots of NPC and Spell scripts which will fix numerous quests.
+- Magister Aledis fixed and new pathing implemented.
+- Carlin Redpath scripted.
+- Defenders of Darrowshire reworked.
+- Implemented Wildmane Cleansing quest objective.
+- Implemented Winterhoof Cleansing quest objective.
+- Implemented Thunderhorn Cleansing quest objective.
+- Disabled WSG/Eye of the storm until fixed as carrying flag causing crashes, and disabled all BG's after 1-60.
+- Potential fix to Officer Jankie's faction.
+- Avatar of Hakkar's level fixed.
+- Removed wrong smart scripts for Priestess Than'darissa - Potential Fix for Crashing.
+- Fixed Laying Waste to the Unwanted Item not working.
+- Implemented SmartAI for Alliance Spy.
+- Fixed Scare the Guano Out Of Them Item spell.
+- Potential fix for Winterfall Spirit Beads Drop Loot.
 
+### Disabled - Battlegrounds:
+
+      -  2 - Warsong Gulch, - Due to crashes.
+      -  2 - Eye of The Storm,- Due to crashes.
+      -  2 - Ruins of Lordaeron,
+      -  2 - Strand of the Ancients,
+      -  2 - Dalaran Sewers,
+      -  2 - Kotmogu's temple,
+      -  2 - SilverShard Mines,
+      -  2 - Twin Peaks,
+      -  2 - Battle for Gilneas,
+      -  2 - Tol'Viron Arena,
+      -  2 - Deepwind Gorge,
+      -  2 - The Tiger's Peak,
+      -  20 - Rated Battleground 10v10
 
 ### Spells and Glyphs:
 - Soothing Mist (statue) added missing healing.
+- Fixed Soothing Broth item quest's spell.
 
 
 ### Blackwing Lair [BWL] 40man Raid:
