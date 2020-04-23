@@ -41,6 +41,9 @@
 - Fixed Scare the Guano Out Of Them Item spell.
 - Potential fix for Winterfall Spirit Beads Drop Loot.
 
+### Donation/Store System:
+- Coming this patch just finishing up prices etc, remember will be only cosmetics and non pay2win services.
+
 ### Disabled - Battlegrounds:
 
       -  2 - Warsong Gulch, - Due to crashes.
