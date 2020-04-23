@@ -6,43 +6,77 @@
 
 ### Core:
 - Implemented Death Knights based upon this poll https://www.strawpoll.me/19829435. [Classes]
-- Updated world chat to world from commands of .chat, .w, .world also updated the overall script.
-- Some updates added to HFC scripts, and restructure.
-- Implemented new core scripts for Deepholm.cpp - Work In Progress.
-- Blasted Lands - Work In Progress - Implemented Phasing System for Old Blasted Lands and Scripted.
-- Item's Resto T18 (2) part fixed, Resto T18 (4) part fixed, Enhancement T18 (2) part fixed.
-- Fixed issues regarding Completeing Quests would bug out UI.
+- Updated world chat to world from commands of .chat, .w, .world and updated the overall script.
+- Some updates added to Hellfire Citadel scripts, and restructured the data.
+- Implemented new core scripts for Deepholm - (Work In Progress).
+- Blasted Lands - Work In Progress - Implemented Phasing System for Old Blasted Lands and Scripted, reworked part of the main quest chain with Loramus Thalipedes and Razelikh the Defiler.
+- Fixed issues for quest completion that would sometimes bug out the UI.
+- Implemented 3/4 of the Gilneas campaign - perfecting and making worgen campaign completely blizzlike undergoing - 80% done.
+- Fixed issue that granted Death Knights that didn't finish the Scarlet Enclave campaign to be able to queue for battlegrounds.
 
-### Database:
-- Fixed up Death Knights to start with hearthstone/runeforging spell have placed a rune forge in Stormwind/Orgrimmar.
-- Removed error where some chars still had x6 rates from dbl xp.
-- Fixed Canyon Chase - Horde and Alliance - Quest script.
-- Potential Fix for Proving Pit quest.
-- Teldrassil - Shade of Kaldorei Quest Chain made Blizzlike and Pathing for some of the Darnassus Hippogryph Riders and fixed their health.
-- Implemented Pathing for countless rares and creatures all over the game, implemented their mechanics and finished pathing nearly all Stormwind Gryphon Riders.
-- Stormshield Pathing - Implemented pathing for some creatures.
+### Database and Core:
+- Fixed up Death Knights to start with hearthstone and runeforging spell - placed a rune forge in Stormwind/Orgrimmar. Players can now play Death Knights in 1-60 progression.
+- Removed error for some characters that still had x6 rates from the double experience event.
+- Fixed Canyon Chase - Horde and Alliance - quest script.
+- Proving Pit quest script implemented.
+- Implemented pathing for some of the Darnassus Hippogryph Riders and fixed their health.
+- Implemented pathing and mechanics for countless rares and creatures all over the game.
+- Finished pathing nearly all Stormwind Gryphon Riders (90%).
+- Stormshield Pathing - Implemented pathing for numerous NPCs in Stormshield.
 - Fixed Dolanaar Delivery Quest.
-- Fixed All Teldrassil Moonwell Quests - 99% blizzlike.
-- Fixed some more crashing errors. 
-- Reworked Gorat's Vengeance Quest - Ashenvale.
-- Ashenvale - Added lots of NPC and Spell scripts which will fix numerous quests.
-- Magister Aledis fixed and new pathing implemented.
-- Carlin Redpath scripted.
-- Defenders of Darrowshire reworked.
-- Implemented Wildmane Cleansing quest objective.
-- Implemented Winterhoof Cleansing quest objective.
-- Implemented Thunderhorn Cleansing quest objective.
-- Disabled WSG/Eye of the storm until fixed as carrying flag causing crashes, and disabled all BG's after 1-60.
-- Potential fix to Officer Jankie's faction.
-- Avatar of Hakkar's level fixed.
+- Fixed All Teldrassil Moonwell Quests and Shade of Kaldorei behavior- 99% blizzlike (todo: emotes - low priority). 
+- Fixed and reworked Gorat's Vengeance Quest - Ashenvale.
+- Ashenvale - Added lots of NPC and Spell scripts which will fix numerous quests in Ashenvale.
+- Magister Aledis fixed and new pathing implemented - Arelion's Secret quest fixed.
+- Carlin Redpath scripted - Fixed Heroes of Darrowshire quest.
+- Defenders of Darrowshire quest reworked.
+- Wildmane Cleansing quest fixed.
+- Winterhoof Cleansing quest fixed.
+- Thunderhorn Cleansing quest fixed.
+- Disabled WSG/Eye of the storm until fixed as carrying flag causing crashes, and disabled all BG's after 1-60 - Temporary fix for crashes.
+- Fixed Officer Jankie's faction.
+- Avatar of Hakkar's level and rank fixed.
 - Removed wrong smart scripts for Priestess Than'darissa - Potential Fix for Crashing.
-- Fixed Laying Waste to the Unwanted Item not working.
-- Implemented SmartAI for Alliance Spy.
+- Fixed Laying Waste to the Unwanted quest item not working.
+- Implemented SmartAI for Alliance Spy - Spy Infestation quest made blizzlike.
 - Fixed Scare the Guano Out Of Them Item spell.
-- Potential fix for Winterfall Spirit Beads Drop Loot.
+- Winterfall Spirit Beads Drop Loot.
+- Disrupt their Reinforcements quest has been fixed.
+- Demoniac Scryer quest has been fully scripted, fixed and made blizzlike.
+- Tirisfal Glades and Deathknell are undergoing a revamp (90% done - blizzlike). This includes the quest A Daughter's Embrace, The Grasp Weakens, the Wakening and more. All have been tweaked, implemented, scripted and made completely blizzlike.
+- Lieutenant Sanders Noose causing nearby players to crash - fixed. Reworked the entire mechanics and behavior of the creature - now completely blizzlike, including nearby creatures.
+- Death's Step Miscreation creature has been fixed and made blizzlike.
+- Hampering their Escape quest has been fixed.
+- Calming the Kodo quest has been fixed and made blizzlike.
+- The Foot of the Citadel quest has been fixed, scripted and made blizzlike.
+- Implemented script for the exorcism of colonel jules quest.
+- Into the world of spirits quest has been fixed.
+- Administering the Salve quest fixed and made blizzlike.
+- Implemented pathing for Lieutenant Valorcall and Forsaken Courier - blizzlike.
+- Fixed duplicate spawns for Marez Cowl.
+- Disabled A Crumbled Up Note quest due to deprecation in 4.0.3.
+- Disabled A Petrified Ancient Leaf and the Ancient leaf quest due to deprecation in 4.0.3.
+- Golem Training quest fixed, implemented and made blizzlike.
+- Done Nothing Wrong quest fixed and made blizzlike.
+- Out of Place quest fixed and made blizzlike.
+- Added equipment to Andorhal Deathguards and added Thrash spell to their auras - blizzlike.
+- Fixed High Priest Benedictus Voss, Captain Vachon, Sergeant Curtis and tons more of NPCs' collision issue.
+- Fixed most of the Ratchet main quest chain - Gazlowe, Baron Longshore and more.
+- Reworked The Sunken Temple - made blizzlike except for Eranikus, the last boss, which needs to be fixed.
+- Gomegaz's model fixed.
+- Implemented pathing for Morin Cloudstalker, Brave Darksky and more creatures in Bloodhoof Village.
+- Implemented and fixed core scripts for Beaten Corpse (Mankrik's wife), Gilthares and Taskmaster Fizzule in Northern Barrens.
+- Fixed Horde Garrison quest "New Goods".
+- Reworked and fixed What's Haunting Witch Hill? quest. Made blizzlike.
+- Fixed What's Going On? quest.
+- Implemented pathing for Moon priestess Amara and her two sentinels.
+- Reworked The Reckoning quest.
+- Implemented pathing for Wyrmrest Guardian.
+- Kyle the Frenzied quest reworked, fixed and made blizzlike.
+
 
 ### Donation/Store System:
-- Coming this patch just finishing up prices etc, remember will be only cosmetics and non pay2win services.
+- Due to the request of many, the donation system will be coming later this patch. The shop will not be 'pay2win' and will hold only cosmetics and misc items.
 
 ### Disabled - Battlegrounds:
 
@@ -61,20 +95,33 @@
       -  20 - Rated Battleground 10v10
 
 ### Spells and Glyphs:
+- Items: Restoration Shamans T18 (2) and (4) part fixed.
+- Items: Enhancement Shamans T18 (2) part fixed.
+- Items: Windwalker Monk T18 (2) and (4) part fixed.
+- Items: Mistweaver Monk T18 (2) and (4) part fixed.
+- Sacred Draenic Incense for Windwalker monks fixed.
+- Rising Sun Kick reworked and fixed.
+- Renewing Mist reworked and fixed.
+- Fixed Eminence's visual and mechanic.
+- Fixed Jade Serpent Statue turning (orientation) to targets issue.
 - Soothing Mist (statue) added missing healing.
 - Fixed Soothing Broth item quest's spell.
-
+- Fixed missing Shadowfiend aura.
+- Fixed Feral Spirits causing the server to crash.
+- Fixed Penance for Priests.
+- Stampede pets fixed and can no longer use spells.
 
 ### Blackwing Lair [BWL] 40man Raid:
 - Fixed all crash issues with all bosses.
-- Fixed all Blackwing lair mobs dmg/spawns still needs some work.
-- All bosses working bar the first bosses egg phase.
-- Finished off Blackwing Lair Scripts bar first boss.
+- Fixed all Blackwing Lair mobs damage - (spawns still needs some work).
+- Fixed all Blackwing Lair bosses - except the first bosses 'egg spawn' phase which needs more work.
 
 
-### Tons of quests, creatures and gameobjects fixes this update please read below.
-Fixed a fair amount in this update will be updating 0.1.7a changelog overtime to list all that it changed once moved to closed issues, but to check if your report is fixed check here: 
+### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
+To check if your report has been closed or fixed, click the link below:
 - https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+
+[+] More updates and fixes will be coming in the next patch.
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.7
