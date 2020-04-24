@@ -78,7 +78,7 @@
 
 
 ### Donation/Store System:
-- Due to the request of many, the donation system will be coming later this patch. The shop will not be 'pay2win' and will hold only cosmetics and misc items.
+- Due to the request of many, the donation system has been released in latest cms update. The shop will not be 'pay2win' and will hold only cosmetics and misc items.
 
 ### Disabled - Battlegrounds:
 
