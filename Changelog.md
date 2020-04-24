@@ -4,7 +4,9 @@
 
 ## 0.1.7a - [Live Now]
 
-### Core:
+
+
+### Core/Database:
 - Implemented Death Knights based upon this poll https://www.strawpoll.me/19829435. [Classes]
 - Updated world chat to world from commands of .chat, .w, .world and updated the overall script.
 - Some updates added to Hellfire Citadel scripts, and restructured the data.
@@ -13,8 +15,7 @@
 - Fixed issues for quest completion that would sometimes bug out the UI.
 - Implemented 3/4 of the Gilneas campaign - perfecting and making worgen campaign completely blizzlike undergoing - 80% done.
 - Fixed issue that granted Death Knights that didn't finish the Scarlet Enclave campaign to be able to queue for battlegrounds.
-
-### Database and Core:
+- Fixed PetAI Doattack/command attack.
 - Fixed up Death Knights to start with hearthstone and runeforging spell - placed a rune forge in Stormwind/Orgrimmar. Players can now play Death Knights in 1-60 progression.
 - Removed error for some characters that still had x6 rates from the double experience event.
 - Fixed Canyon Chase - Horde and Alliance - quest script.
@@ -73,6 +74,7 @@
 - Reworked The Reckoning quest.
 - Implemented pathing for Wyrmrest Guardian.
 - Kyle the Frenzied quest reworked, fixed and made blizzlike.
+- Fixed all issues with Runeforge/spell not working.
 
 
 ### Donation/Store System:
@@ -108,6 +110,7 @@
 - Fixed missing Shadowfiend aura.
 - Fixed Feral Spirits causing the server to crash.
 - Fixed Penance for Priests.
+- Fixed all issues for Hunters with pet attack.
 
 ### Blackwing Lair [BWL] 40man Raid:
 - Fixed all crash issues with all bosses.
