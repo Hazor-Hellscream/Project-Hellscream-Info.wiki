@@ -82,8 +82,6 @@
 
 ### Disabled - Battlegrounds:
 
-      -  2 - Warsong Gulch, - Due to crashes.
-      -  2 - Eye of The Storm,- Due to crashes.
       -  2 - Ruins of Lordaeron,
       -  2 - Strand of the Ancients,
       -  2 - Dalaran Sewers,
