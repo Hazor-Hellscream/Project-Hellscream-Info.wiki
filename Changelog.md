@@ -2,7 +2,44 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.7a - [Live Now]
+## 0.1.8 - [Live Now]
+
+
+
+### Realm Changes:
+- Released PvP Instant 100 FFA realm, along side the x3 progression realm.
+
+### [Instant 100]:
+- Implemented a Killstreak system to give [Emblem of Heroism] the new basic s2 currency.
+- Added mall.
+- Added all trainers.
+- Fixed up Glyphs still needs a lot of missing ones overtime but most are there.
+- All enchants are usable now via npc.
+- Hunter pet npc added still needs more pets added.
+- Added s1 epic as starter gear.
+- All rep on character creation.
+- Added on each kill you get 1 [Emblem of Heroism] and for a death you will lose one.
+- Added anti-farming honor [Emblem of Heroism] etc via IP checks.
+- Added anti advertising script to prevent any url's being shared.
+- Added Guild master, bank and mailbox.
+- Runeforge added.
+- [Tome of Clear Mind] added to trade supplies vendor.
+- Crossfaction bg's and arenas shortly, plus new Battle Royale npc and mode via mall.
+- Tabard vendor added.
+- World chat system enabled via .w .world or .chat commands.
+- S3 vendors will be Conquest Points, S2 Elite will be Honor, S2 normal will be [Emblem of Heroism].
+- Added Warmount vendors.
+
+
+
+### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
+To check if your report has been closed or fixed, click the link below:
+- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+
+[+] More updates and fixes will be coming in the next patch.
+-----------------------------------------------------------------------------------------------
+
+## 0.1.7a
 
 
 
@@ -114,13 +151,6 @@
 - Fixed all crash issues with all bosses.
 - Fixed all Blackwing Lair mobs damage - (spawns still needs some work).
 - Fixed all Blackwing Lair bosses - except the first bosses 'egg spawn' phase which needs more work.
-
-
-### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
-To check if your report has been closed or fixed, click the link below:
-- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
-
-[+] More updates and fixes will be coming in the next patch.
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.7
