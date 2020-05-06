@@ -12,7 +12,6 @@
 ### [Instant 100]:
 - Implemented a Killstreak system to give [Emblem of Heroism] the new basic s2 currency.
 - Added mall.
-- Added all trainers.
 - Rep npc added to trainer.
 - Fixed up Glyphs still needs a lot of missing ones overtime but most are there.
 - All enchants are usable now via npc.
@@ -26,6 +25,7 @@
 - [Tome of Clear Mind] added to trade supplies vendor.
 - Crossfaction bg's and arenas shortly, plus new Battle Royale npc and mode via mall.
 - Tabard vendor added.
+- Barber chair added.
 - World chat system enabled via .w .world or .chat commands.
 - S3 vendors will be Conquest Points, S2 Elite will be Honor, S2 normal will be [Emblem of Heroism].
 - Added Warmount vendors.
