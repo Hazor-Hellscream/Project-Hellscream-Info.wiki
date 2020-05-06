@@ -18,7 +18,6 @@
 - All enchants are usable now via npc.
 - Hunter pet npc added still needs more pets added.
 - Added s1 epic as starter gear.
-- All rep on character creation.
 - Added on each kill you get 1 [Emblem of Heroism] and for a death you will lose one.
 - Added anti-farming honor [Emblem of Heroism] etc via IP checks.
 - Added anti advertising script to prevent any url's being shared.
