@@ -34,6 +34,12 @@
 - [Resolve] - passive fixed for all classes.
 - [Glyph of Blazing Trail] fixed.
 
+### Zul'Gurub [ZG] 20man Raid:
+- Implemented classic lvl 60 version of the raid.
+- Fixed Zul'Gurub [ZG] mobs damage - (spawns/pathing still needs some work).
+- Fixed all Zul'Gurub [ZG] bosses.
+- Added fix to some bosses not resting correctly.
+
 ### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
 To check if your report has been closed or fixed, click the link below:
 - https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
