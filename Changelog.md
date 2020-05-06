@@ -25,7 +25,7 @@
 - [Tome of Clear Mind] added to trade supplies vendor.
 - Crossfaction bg's and arenas shortly, plus new Battle Royale npc and mode via mall.
 - Tabard vendor added.
-- Barber chair added.
+- Barber chair, guild bank and banker npc added.
 - World chat system enabled via .w .world or .chat commands.
 - S3 vendors will be Conquest Points, S2 Elite will be Honor, S2 normal will be [Emblem of Heroism].
 - Added Warmount vendors.
