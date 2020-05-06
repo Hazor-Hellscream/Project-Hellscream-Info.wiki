@@ -30,7 +30,9 @@
 - S3 vendors will be Conquest Points, S2 Elite will be Honor, S2 normal will be [Emblem of Heroism].
 - Added Warmount vendors.
 
-
+### Spells and Glyphs:
+- [Resolve] - passive fixed for all classes.
+- [Glyph of Blazing Trail] fixed.
 
 ### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
 To check if your report has been closed or fixed, click the link below:
