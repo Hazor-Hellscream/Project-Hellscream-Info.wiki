@@ -13,6 +13,7 @@
 - Implemented a Killstreak system to give [Emblem of Heroism] the new basic s2 currency.
 - Added mall.
 - Added all trainers.
+- Rep npc added to trainer.
 - Fixed up Glyphs still needs a lot of missing ones overtime but most are there.
 - All enchants are usable now via npc.
 - Hunter pet npc added still needs more pets added.
