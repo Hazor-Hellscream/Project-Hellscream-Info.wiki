@@ -21,6 +21,7 @@
 - Implemented Scarlet Monastery MoP version.
 - Implemented Scarlet Halls.
 - Implemented Scholomance MoP version.
+- Implemented Sunken Temple MoP version.
 - Fixed all issues with Shadowfang Keep.
 - [Razorfen Downs WoD version is under-development]
 
