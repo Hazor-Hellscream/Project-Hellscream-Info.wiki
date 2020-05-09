@@ -7,17 +7,24 @@
 ### Core/Database:
 - Rewrote all diminishing returns, all should be correct.
 - Players can now receive conquest points from arena.
-- Some spells that teleport you to an object or target no longer drop combat
-- Shroud of Concealment and Mage Invisibility now no longer get removed on arena start
-- An exploit regarding Chi Wave and combat has been resolved
+- Some spells that teleport you to an object or target no longer remove the player from combat.
+- Shroud of Concealment and Mage Invisibility now no longer get removed when arena starts.
 - Fixed all issues regarding pets
-- A few issues regarding server crashing have been resolved.
-- The whole movement system has received an overhaul. You should find npcs move much better now, as well as spells and abilities regarding movement such as Fear now behave in a blizzlike manner.
-- Fixed unblizzlike issue where, when feared, movement is reset back to 100%. Now keeps your movement speed.
-- Fix issue where you could not move your pet with petmoveto
-- Pets now attack when provoked with spells like taunt
-- Fear now has correct pathing and is blizzlike
+- Fixed numerous issues causing server crashes.
+- The whole movement system has received an overhaul. This impacts smooth movement for creatures, spells and more.
+- Fixed an un-blizzlike issue where, when feared, movement speed is reset back to 100%. Now it keeps your movement speed.
+- Fix issue where you could not move your pet with Pet-MoveTo command.
+- Pets now attack when provoked with spells like taunt..
+- Fear now has correct pathing and is blizzlike.
 
+### Instances:
+- Implemented Scarlet Monastery MoP version.
+- Implemented Scarlet Halls.
+- Implemented Scholomance MoP version.
+- Fixed all issues with Shadowfang Keep.
+- [Razorfen Downs WoD version is under-development]
+
+### Classes -:
 ### Rogue:
 - Fixed an issue where Death From Above could be used while rooted
 - Updates to Shadowstep and Killing Spree teleportation
@@ -37,14 +44,123 @@
 - Pain Suppression can no longer be used while in Cyclone
 
 ### Warlock:
-- Fixed issue where Demonic Gateway wasn't placeable in majority of circumstances, now blizzlike
+- Fixed issue where Demonic Gateway wasn't placeable in majority of circumstances, now blizzlike.
+
+### Monk:
+- Fixed Chi Wave's exploit causing players not PvP flagged to enter combat with the monk and flag for PvP.
 
 ### Warrior:
 - Implemented Glyph of the Blazing Trail
 
 ### World Bosses:
-- Implemented classic lvl 60 versions of Azuregos and Lord Kazzak.
-- Pathing and scripting drops etc all reworked now.
+- Implemented classic lvl 60 versions of Azuregos and Lord Kazzak. Loot, pathing, creature texts, mechanics and all.
+- [Celestials at Timeless Isle are under-development]
+
+### Quests & Creatures:
+- Implemented Part of the Uldum Introduction Questchain (Adarrah and the cavalry).
+- Club Foote now scripted and it's completely blizzlike.
+- A Most Unusual Map - fixed Gazlowe and Gagsprocket's texts on quest reward.
+- Fixed Gurubashi Bat Rider issue causing it to not be attackable in Zul'Gurub.
+- Fixed and scripted Springing the Trap quest.
+- Fixed Spirit of Azuregos gossip menu.
+- Implemented Children of Goldshire's Event.
+- Implemented pathing for Eastvale Peasants in Elwynn Forest.
+- Added gossip menu texts for a dozen NPCs in Elwynn Forest.
+- Fixed To Legion Hold Quest.
+- Fixed a dozen quests in Wetlands, Loch Modan, Duskwood and Redridge Mountains - these zones are now supposed to have most quests working (needs further testing).
+- Fixed Banshee's Revenge quest and scripted it.
+- Fixed Balance Must Be Preserved quest.
+- Fixed Lord of Blackrock Quest Event for Orgrimmar and Stormwind City.
+- Fixed Suspicious Hoofprints (Horde Version) Quest.
+- Fixed Gamel The Cruel Quest.
+- Fixed Return to Angrathar quest cinematic.
+- Fixed Rescue the Fallen quest.
+- Fixed Chief Squealer Thornmantle's mechanics.
+- Fixed Rite of Winds Quest.
+- Fixed Rite of Visions Quest.
+- Fixed Starting Zones Quest issue causing Shadow Word: Pain to award Kill Credit twice.
+- Fixed Captured Sentinel's visual (now chained to the poll).
+- Fixed Carcass Collection Quest.
+- Fixed Rise, Obsidion Quest.
+- Fixed Soothing Spirits Quest.
+- Fixed Kodo Round-up Quest issue.
+- Removed Gizelton Caravan and Bodyguard for Hire quests.
+- Fixed Dark Heart quest.
+- Fixed Sealing the Dream quest.
+- Fixed Lethlas and Jademir Echospawn texts.
+- Fixed Officer Jankie's faction and spawn her mount.
+- Fixed The Wakening - now made blizzlike.
+- Fixed All Troll Patrol Quests.
+- Fixed Abbsholutely thish Will Work Quest.
+- Fixed Arcanist Torseldori and Bloodmage's fight.
+- Fixed Bombarding the Ballistae - missing visuals.
+- Fixed Discovering Your roots Quest.
+- Fixed Drop it then Rock it Quest.
+- Fixed Fhwoor Smash! Quest.
+- Fixed Killing Two Scourage with One Skeleton Quest.
+- Fixed King of the Foulweld Quest.
+- Fixed Portals of the Legion Quest.
+- Fixed Souls at Unrest Quest.
+- Fixed Taken in the Night Quest.
+- Fixed Translation to Ello Quest.
+- Fixed Underbog Colossus mechanics.
+- Fixed Warsong Recruitment Officer giving duplicate quests.
+- Fixed A Race Against Time Quest.
+- Fixed Aberrations Quest.
+- Fixed An Undead's Best Friend Quest.
+- Fixed Blighted Last Rites - blizzlike script.
+- Fixed Grizzly Hills Giant's mechanics.
+- Fixed Harvest Collector Quest.
+- Fixed Hellscream's Champion Quest.
+- Improved Leave Our Mark Quest.
+- Fixed Master the Storm Quest.
+- Fixed On Spirit Wings Quest.
+- Fixed Protecting Our Own Quest.
+- Fixed Reclusive Runemaster Quest.
+- Fixed Rivenwood Captives Quest.
+- Fixed Slaves to Saronite Quest.
+- Fixed Take Down Tethyr Quest.
+- Fixed The Cipher of Damnation Quest.
+- Fixed The Earthbinder Quest.
+- Fixed The Perfect Dissemblance Quest.
+- Fixed The Elder Crone Quest.
+- Fixed Vi'el - now a vendor.
+- Fixed Aerie Peak's creatures - no longer hostile to Alliance players.
+- Fixed Wing Commander Brack's Gossip menu for Quests.
+- Removed Gremix, Doreen and Tara duplicates.
+- Fixed Brother Paxton and Stormwind Infantry - Northshire is now 100% blizzlike.
+
+- Fixed and removed many duplicates in Pandaria.
+- Fixed Ordos's areatrigger - now doesn't require the legendary cloak.
+- Fixed Yorik Sharpeye (rare), text, respawn timer and mechanics.
+- Fixed Jade Serpent Temple entrance phasing.
+- Fixed many creatures and gameobjects in Krasarang Wilds (Signal Fire, Scout Layna, Warlord Bloodhilt, High Marshal Twinbraid, Hilda Hornswaggle and Marshall Troteman).
+- Fixed Sya Zhong's mechanics.
+- Fixed Shadow-pan Flare quest spell.
+
+
+- Implemented pathing and mechanics for the new WoD guards at Ghostlands.
+- Implemented pathing and mechanics for Skyguard Handler.
+- Implemented pathing and mechanics for Winthren, Tynna and Zalle.
+- Implemented pathing and mechanics for Matt, John and the other kids in Goldshire.
+- Implemented pathing and mechanics for William and Donna.
+- Implemented pathing for dozens of Vile Familiars and spawned them inside Burning Cove in Durotar.
+- Implemented pathing and mechanics for Brother Daniel.
+- Implemented pathing and mechanics for Fang and Erk and guards nearby.
+- Implemented pathing and mechanics for Fineous Darkvire (Blackrock Depths Elite Mini-boss).
+- Implemented pathing and mechanics for Fleshfiends in Netherstorm.
+- Implemented pathing and mechanics for Harlene Plainwalker.
+- Implemented pathing and mechanics for creatures all around Honor Hold.
+- Implemented pathing and mechanics for Horde Laborers in Mor'shan Ashenvale and fixed Mor'shan Defenders and nearby creatures.
+- Implemented pathing and mechanics for Kayneth Stillwind.
+- Implemented pathing and mechanics for Mirvedon and Dawne.
+- Implemented pathing and mechanics for Nurse Lillian.
+- Implemented pathing and mechanics for Razia.
+- Implemented pathing and mechanics for Tormented Spirit (Rare) and fixed the respawn timer.
+- Implemented pathing and mechanics for Welethelon, Noraelath, Rahein and Feledis.
+- Implemented pathing and mechanics for Mogg and Pooka.
+
+
 
 ### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
 To check if your report has been closed or fixed, click the link below:
