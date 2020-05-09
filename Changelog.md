@@ -2,8 +2,58 @@
 
 ![](https://hellscream.org/template/wod/images/wow-logo.png)
 
-## 0.1.8 - [Live Now]
+## 0.1.9 - [Live Now]
 
+### Core/Database:
+- Rewrote all diminishing returns, all should be correct.
+- Players can now receive conquest points from arena.
+- Some spells that teleport you to an object or target no longer drop combat
+- Shroud of Concealment and Mage Invisibility now no longer get removed on arena start
+- An exploit regarding Chi Wave and combat has been resolved
+- Fixed all issues regarding pets
+- A few issues regarding server crashing have been resolved.
+- The whole movement system has received an overhaul. You should find npcs move much better now, as well as spells and abilities regarding movement such as Fear now behave in a blizzlike manner.
+- Fixed unblizzlike issue where, when feared, movement is reset back to 100%. Now keeps your movement speed.
+- Fix issue where you could not move your pet with petmoveto
+- Pets now attack when provoked with spells like taunt
+- Fear now has correct pathing and is blizzlike
+
+### Rogue:
+- Fixed an issue where Death From Above could be used while rooted
+- Updates to Shadowstep and Killing Spree teleportation
+- Subterfuge and Flare now behave correctly together
+
+### Mage:
+- Fixed an issue where Frostjaw wouldn't silence the target if the target was Triple DR root.
+- Frozen orb has been reworked, now closer to blizzlike
+
+### Druid:
+- Solar Beam now locks out target's casted school
+
+### Hunter:
+- Fixed all known issues with Flare
+
+### Priest:
+- Pain Suppression can no longer be used while in Cyclone
+
+### Warlock:
+- Fixed issue where Demonic Gateway wasn't placeable in majority of circumstances, now blizzlike
+
+### Warrior:
+- Implemented Glyph of the Blazing Trail
+
+### World Bosses:
+- Implemented classic lvl 60 versions of Azuregos and Lord Kazzak.
+- Pathing and scripting drops etc all reworked now.
+
+### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
+To check if your report has been closed or fixed, click the link below:
+- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
+
+[+] More updates and fixes will be coming in the next patch.
+-----------------------------------------------------------------------------------------------
+
+## 0.1.8
 
 
 ### Realm Changes:
@@ -39,12 +89,6 @@
 - Fixed Zul'Gurub [ZG] mobs damage - (spawns/pathing still needs some work).
 - Fixed all Zul'Gurub [ZG] bosses.
 - Added fix to some bosses not resting correctly.
-
-### Lots more quests, creatures, gameobjects and spells have been fixed in this update. Please read below.
-To check if your report has been closed or fixed, click the link below:
-- https://github.com/Hazor-Hellscream/Project-Hellscream-Info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fixed+Needs+Testing%22
-
-[+] More updates and fixes will be coming in the next patch.
 -----------------------------------------------------------------------------------------------
 
 ## 0.1.7a
