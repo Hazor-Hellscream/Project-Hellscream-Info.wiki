@@ -9,13 +9,13 @@
 - Players can now receive conquest points from arena.
 - Some spells that teleport you to an object or target no longer remove the player from combat.
 - Shroud of Concealment and Mage Invisibility now no longer get removed when arena starts.
-- Fixed all issues regarding pets
+- Fixed all issues regarding pets.
 - Fixed numerous issues causing server crashes.
 - The whole movement system has received an overhaul. This impacts smooth movement for creatures, spells and more.
 - Fixed an un-blizzlike issue where, when feared, movement speed is reset back to 100%. Now it keeps your movement speed.
-- Fix issue where you could not move your pet with Pet-MoveTo command.
-- Pets now attack when provoked with spells like taunt..
-- Fear now has correct pathing and is blizzlike.
+- Fix issue where you could not move your pet with the command Move To.
+- Pets now attack when provoked with spells like taunt.
+- Fear now has correct pathing and it's blizzlike.
 
 ### Instances:
 - Implemented Scarlet Monastery MoP version.
@@ -26,22 +26,22 @@
 
 ### Classes -:
 ### Rogue:
-- Fixed an issue where Death From Above could be used while rooted
-- Updates to Shadowstep and Killing Spree teleportation
-- Subterfuge and Flare now behave correctly together
+- Fixed an issue where Death From Above could be used while rooted.
+- Updates to Shadowstep and Killing Spree teleportation.
+- Fixed an issue where a rogue would get Subtefurge when revealed by any Flare effect.
 
 ### Mage:
 - Fixed an issue where Frostjaw wouldn't silence the target if the target was Triple DR root.
-- Frozen orb has been reworked, now closer to blizzlike
+- Frozen Orb has been reworked, now closer to blizzlike.
 
 ### Druid:
-- Solar Beam now locks out target's casted school
+- Solar Beam now locks out target's casted school.
 
 ### Hunter:
-- Fixed all known issues with Flare
+- Fixed all known issues with Flare.
 
 ### Priest:
-- Pain Suppression can no longer be used while in Cyclone
+- Pain Suppression can no longer be used while in Cyclone.
 
 ### Warlock:
 - Fixed issue where Demonic Gateway wasn't placeable in majority of circumstances, now blizzlike.
@@ -50,7 +50,7 @@
 - Fixed Chi Wave's exploit causing players not PvP flagged to enter combat with the monk and flag for PvP.
 
 ### Warrior:
-- Implemented Glyph of the Blazing Trail
+- Implemented Glyph of the Blazing Trail.
 
 ### World Bosses:
 - Implemented classic lvl 60 versions of Azuregos and Lord Kazzak. Loot, pathing, creature texts, mechanics and all.
