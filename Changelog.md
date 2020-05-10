@@ -5,6 +5,8 @@
 ## 0.1.9 - [Live Now]
 
 ### Core/Database:
+- [CRASH FIX] Always send the specified RewardNextQuest regardless of eventual scripts.
+- [CRASH FIX] Always send the specified RewardNextQuest regardless of eventual scripts.
 - Rewrote all diminishing returns, all should be correct.
 - Players can now receive conquest points from arena.
 - Some spells that teleport you to an object or target no longer remove the player from combat.
@@ -25,7 +27,8 @@
 - Fixed all issues with Shadowfang Keep.
 - [Razorfen Downs WoD version is under-development]
 
-### Classes -:
+## Classes:
+
 ### Rogue:
 - Fixed an issue where Death From Above could be used while rooted.
 - Updates to Shadowstep and Killing Spree teleportation.
@@ -41,14 +44,15 @@
 ### Hunter:
 - Fixed all known issues with Flare.
 
+### Monk:
+- Fixed Chi Wave's exploit causing players not PvP flagged to enter combat with the monk and flag for PvP.
+
 ### Priest:
 - Pain Suppression can no longer be used while in Cyclone.
 
 ### Warlock:
 - Fixed issue where Demonic Gateway wasn't placeable in majority of circumstances, now blizzlike.
-
-### Monk:
-- Fixed Chi Wave's exploit causing players not PvP flagged to enter combat with the monk and flag for PvP.
+- Guardians fix for Infernal, Abyssal, Demonguard and Terroguard.
 
 ### Warrior:
 - Implemented Glyph of the Blazing Trail.
