@@ -6,7 +6,7 @@
 
 ### Core/Database:
 - [CRASH FIX] Always send the specified RewardNextQuest regardless of eventual scripts.
-- [CRASH FIX] Always send the specified RewardNextQuest regardless of eventual scripts.
+- [CRASH FIX] Temp fix to arena crashing issue.
 - Rewrote all diminishing returns, all should be correct.
 - Players can now receive conquest points from arena.
 - Some spells that teleport you to an object or target no longer remove the player from combat.
@@ -18,6 +18,10 @@
 - Fix issue where you could not move your pet with the command Move To.
 - Pets now attack when provoked with spells like taunt.
 - Fear now has correct pathing and it's blizzlike.
+- Players can now earn Conquest Points.
+- Shroud of Concealment and mage Invisibility are no longer removed at arena start.
+- Potential BWL Attunement quest fix.
+- Adjusted rating algorithm. 
 
 ### Instances:
 - Implemented Scarlet Monastery MoP version.
@@ -29,33 +33,43 @@
 
 ## Classes:
 
-### Rogue:
-- Fixed an issue where Death From Above could be used while rooted.
-- Updates to Shadowstep and Killing Spree teleportation.
-- Fixed an issue where a rogue would get Subtefurge when revealed by any Flare effect.
+### Druid:
+- Solar Beam now locks out target's casted school.
+- Faerie Swarm now 18 seconds in PvP and Slow 15 seconds.
+
+### Hunter:
+- Fixed all known issues with Flare.
 
 ### Mage:
 - Fixed an issue where Frostjaw wouldn't silence the target if the target was Triple DR root.
 - Frozen Orb has been reworked, now closer to blizzlike.
 
-### Druid:
-- Solar Beam now locks out target's casted school.
-
-### Hunter:
-- Fixed all known issues with Flare.
-
 ### Monk:
 - Fixed Chi Wave's exploit causing players not PvP flagged to enter combat with the monk and flag for PvP.
+- Soothing Mist statue healing value fixed.
+- Soothing Mist visual fixed.
+- Mana Tea is now built up while out of combat.
+
+### Paladin:
+- Seraphim visual spell fixed.
 
 ### Priest:
 - Pain Suppression can no longer be used while in Cyclone.
 
+### Rogue:
+- Fixed an issue where Death From Above could be used while rooted.
+- Updates to Shadowstep and Killing Spree teleportation.
+- Fixed an issue where a rogue would get Subtefurge when revealed by any Flare effect.
+
 ### Warlock:
 - Fixed issue where Demonic Gateway wasn't placeable in majority of circumstances, now blizzlike.
 - Guardians fix for Infernal, Abyssal, Demonguard and Terroguard.
+- Soulstone fixed mostly still needs some more updates.
 
 ### Warrior:
 - Implemented Glyph of the Blazing Trail.
+- Storm Bolt now applies the stun effect on hit.
+- Glyph of Raging Wind fixed.
 
 ### World Bosses:
 - Implemented classic lvl 60 versions of Azuregos and Lord Kazzak. Loot, pathing, creature texts, mechanics and all.
